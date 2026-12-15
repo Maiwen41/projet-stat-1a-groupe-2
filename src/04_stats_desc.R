@@ -32,20 +32,3 @@ loto|>
   summarise(
     moyenne_grilles=mean(nb_grilles_estime)
   )
-
-loto |>
-  mutate(
-    moyenne_numeros = rowMeans(across(starts_with("boule_")))
-  ) |>
-  ggplot(aes(x = moyenne_numeros)) +
-  geom_histogram(
-    bins = 50,
-    fill = "steelblue",
-    color = "white"
-  ) +
-  labs(
-    title = "Distribution de la moyenne des cinq numéros tirés",
-    x = "Moyenne des cinq numéros",
-    y = "Nombre de tirages"
-  ) +
-  theme_minimal()
