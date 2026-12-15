@@ -34,3 +34,4 @@ numeros <- loto |>
 
 numeros |>
   arrange(derniere_sortie)
+
